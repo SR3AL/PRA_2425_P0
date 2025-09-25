@@ -27,7 +27,7 @@ int main(){
 	}else{
 		return -1;
 	}
-        BrazoRobotico br(coorX, coorY, coorZ, holding);
+	BrazoRobotico br(coorX, coorY, coorZ, holding);	
         if(!br.getHold()){
 		string cadena;
         	cout << "Coordenadas de pick (separadas por comas): ";
